@@ -372,7 +372,7 @@ By integrating semantic retrieval, keyword search, hybrid ranking, and Large Lan
 
 ## 👨‍💻 Developer
 
-**Developed by: Revanth**
+**Developed by: Jahnavi **
 
 **Project:** Telangana Summit Hybrid RAG Assistant
 
